@@ -1,77 +1,51 @@
-<!DOCTYPE html>
-<html lang="ko"><head><meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>김제은 | Portfolio · Operations &amp; Process Improvement</title><style>
-:root{--p:#7953a5;--dark:#292337;--muted:#6f6977;--line:#e7e0eb;--bg:#faf9fc}
-*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--dark);font:15px/1.75 'Pretendard','Noto Sans KR','Malgun Gothic',sans-serif}a{text-decoration:none;color:inherit}.wrap{max-width:1000px;margin:auto;padding:0 28px}
-nav{background:#fff;position:sticky;top:0;z-index:10;border-bottom:1px solid var(--line)}nav .wrap{display:flex;align-items:center;justify-content:space-between;min-height:58px}nav a{font-size:13px;font-weight:700}nav .links{display:flex;gap:22px}nav .brand{color:var(--p);font-size:16px}
-.cover{height:480px;background:#8c6bad;display:flex;align-items:center;justify-content:center;position:relative;color:white;text-align:center;overflow:hidden}.cover:before{content:"";position:absolute;inset:24px;border:1px solid #ffffff48}.cover:after{content:"";position:absolute;width:250px;height:250px;right:-65px;bottom:-160px;border:1px solid #ffffff2e;border-radius:50%}.cover h1{font-size:clamp(65px,11vw,110px);line-height:1;letter-spacing:-.065em;margin:0;font-weight:850}.cover p{font-size:13px;margin:22px 0 0;opacity:.92}
-section{padding-top:64px}.eyebrow{font-size:12px;color:var(--p);font-weight:850;letter-spacing:.1em}h2{font-size:29px;letter-spacing:-.055em;line-height:1.35;margin:10px 0 14px}h3{font-size:22px;letter-spacing:-.04em;line-height:1.4;margin:7px 0}.lead{font-size:17px;font-weight:650;line-height:1.75;max-width:840px}.muted{color:var(--muted)}.small{font-size:12px;color:var(--muted)}.panel{background:white;border:1px solid var(--line);border-radius:16px;padding:27px;margin:20px 0}.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.grid2{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}.mini{background:#f7f3fa;border-radius:12px;padding:17px}.mini b{display:block;font-size:15px;margin-bottom:5px}.num{font-size:31px;font-weight:850;color:var(--p);letter-spacing:-.045em}.grid3 .num{font-size:clamp(19px,2.35vw,25px);letter-spacing:-.035em;line-height:1.35;white-space:nowrap}.tag{display:inline-block;padding:3px 11px;background:#f1ebf8;color:#67428b;font-weight:750;border-radius:99px;font-size:11px}.tag.done{background:#eaf5ef;color:#236b50}.callout{border-left:4px solid var(--p);background:#f6f1fa;padding:13px 17px;border-radius:0 10px 10px 0;margin:20px 0;font-weight:750}.kicker{color:var(--p);font-size:12px;font-weight:850}.case{background:white;border:1px solid var(--line);border-radius:18px;padding:30px;margin:22px 0}.casehead{display:flex;justify-content:space-between;gap:14px;align-items:flex-start}.block{padding:13px 0;border-bottom:1px solid #eee9f1}.block:last-child{border-bottom:0}.block strong{display:block;font-size:13px;margin-bottom:4px;color:#5f407e}.block p{margin:0;font-size:14px}.flow{display:grid;grid-template-columns:repeat(4,1fr);gap:9px;margin:19px 0}.flow div{background:#f3edf8;border-radius:11px;padding:15px 9px;text-align:center;font-size:12px;font-weight:750}.flow span{display:block;color:#8e6bae;font-size:12px;margin-bottom:3px}.compare{display:grid;grid-template-columns:1fr 1fr;gap:14px}.compare>div{padding:18px;background:#f8f5fb;border-radius:12px}.compare strong{display:block;color:var(--p);font-size:23px}.compare b{font-size:12px}.bar{height:12px;background:#eae3ef;border-radius:12px;overflow:hidden}.bar>i{display:block;height:100%;background:var(--p)}.metric{display:flex;justify-content:space-between;font-size:13px;font-weight:700;margin:10px 0 4px}.footer{margin-top:70px;padding:34px 0;border-top:1px solid var(--line);color:var(--muted);font-size:12px}.button{display:inline-block;border:1px solid var(--p);color:var(--p);padding:9px 17px;border-radius:9px;font-weight:750;font-size:13px}.index{display:flex;flex-wrap:wrap;gap:9px}.index a{background:white;border:1px solid var(--line);border-radius:9px;padding:7px 12px;font-size:12px;font-weight:700}
-@media(max-width:700px){.cover{height:350px}.grid3,.grid2,.compare{grid-template-columns:1fr}.flow{grid-template-columns:repeat(2,1fr)}.case{padding:21px}.wrap{padding:0 18px}nav .links{gap:12px}section{padding-top:42px}h2{font-size:24px}}
-@media print{nav{display:none}.cover{height:220px;print-color-adjust:exact;-webkit-print-color-adjust:exact}section{padding-top:26px}.case{break-inside:avoid}}
-
-/* V6: cover and project overview */
-.overview-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:24px}
-.overview-grid .num{font-size:clamp(19px,2.5vw,26px);line-height:1.4;white-space:normal}
-.overview-grid .mini{padding:17px 20px}
-.case{scroll-margin-top:78px}
-@media(max-width:700px){.overview-grid{gap:9px}.overview-grid .mini{padding:13px}.overview-grid .mini b{font-size:13px}.overview-grid .num{font-size:18px}.overview-grid .small{font-size:11px}}
-@media print{.overview-grid{margin-top:12px}}
-</style></head><body>
-<nav><div class="wrap"><a class="brand" href="https://kimyn6727.github.io/portfolio/">KIM JEEUN</a><div class="links"><a href="https://kimyn6727.github.io/portfolio/">이력서</a><a href="#projects">프로젝트</a><a href="mailto:kimyn6727@naver.com">CONTACT</a></div></div></nav>
-<header class="cover"><div><h1>portfolio</h1><p>김제은 포트폴리오</p></div></header>
-<main class="wrap">
-<section><div class="eyebrow">OPERATIONS · CX ANALYTICS · PROCESS DESIGN</div><h2>새로운 도메인에서도, 일하는 방식을 설계합니다.</h2>
-<p class="lead">제조와 이커머스의 서로 다른 환경에서 업무 흐름과 고객 불편을 분석하고, 반복되는 판단을 운영 규칙으로 바꾸며, 데이터를 실행 가능한 개선안으로 연결해 왔습니다.</p>
-<p class="muted">특정 상품의 전문지식보다 <b>문제를 정의하는 방법, 기준을 설계하는 과정, 현장에서 작동하도록 검증하는 실행력</b>을 보여주는 사례를 모았습니다.</p>
-<div class="overview-grid"><div class="mini"><b>운영 효율 개선</b><div class="num">8~10분 → 3분 이내</div><div class="small">집중입고 리스트 · 운영 적용</div></div><div class="mini"><b>재고검품 준비 개선</b><div class="num">5분 이상 → 3분 이내</div><div class="small">WMS·VOC 입력 후 리스트 생성 · 운영 적용</div></div><div class="mini"><b>고객 경험 분석</b><div class="num">VOC 모니터링</div><div class="small">리뷰 수집·분류·급증 탐지 · 개인 프로젝트</div></div><div class="mini"><b>사용자 흐름 설계</b><div class="num">5개 업무 통합</div><div class="small">QR·Web App · 2주 파일럿</div></div><div class="mini"><b>운영 의사결정</b><div class="num">시즌 종료 반영</div><div class="small">VOC·품질 데이터 기반 운영 판단</div></div></div>
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="김제은의 경력과 프로젝트. 식품 제조와 이커머스 경험을 바탕으로 운영·기획·품질·데이터를 연결합니다.">
+<meta name="theme-color" content="#ffffff"><title>김제은 | 경력과 프로젝트</title>
+<link rel="stylesheet" href="style-v7.css"><script src="data-v8.js" defer></script><script src="app-v8.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#content">본문으로 이동</a>
+<header class="site-header"><nav aria-label="주 메뉴"><a href="#home" data-nav="home" aria-current="page">홈</a><a href="#profile" data-nav="profile">프로필</a><a href="#projects" data-nav="projects">프로젝트 리스트</a></nav></header>
+<main id="content" class="page" tabindex="-1">
+<section id="home-view" class="view" aria-labelledby="home-title">
+  <header class="home-intro">
+    <div><h1 id="home-title">김 제 은</h1><p class="home-lead">목적과 방향에 맞게 기획합니다.</p><p class="home-description">식품제조와 이커머스에서 쌓은 경험을 바탕으로 데이터를 분석하고 실행 가능한 최적의 방법을 제안합니다.</p><div class="pill-group"><span class="pill mint">식품 QC</span><span class="pill mint">QA</span><span class="pill mint">운영</span><span class="pill mint">기획</span><span class="pill mint">품질분석</span><span class="pill peach">Apps Script</span><span class="pill peach">표준화</span><span class="pill peach">자동화</span></div></div>
+    <a class="quiet-link" href="#profile">프로필 보기</a>
+  </header>
+  <section class="home-capabilities" aria-labelledby="home-capabilities-title">
+    <h2 id="home-capabilities-title">핵심역량</h2>
+    <div class="home-capability-grid"><article><h3>데이터 기반 운영 분석</h3><p>입하·검품·회송·VOC 분석을 통한 운영 이슈 파악 및 개선 과제 도출</p></article><article><h3>프로세스 개선·자동화</h3><p>Apps Script·웹앱 기반 검품·마감·보고 업무 자동화 및 운영 절차 표준화</p></article><article><h3>현장 중심 운영 설계</h3><p>작업 흐름과 현장 제약을 고려한 업무 기준 및 관리 체계 설계</p></article><article><h3>자기주도적 개선 실행</h3><p>현장 문제 발굴부터 개선안 기획·검증·적용까지 주도</p></article></div>
+  </section>
+  <section class="home-featured" aria-labelledby="home-featured-title">
+    <div class="home-featured-heading"><div><h2 id="home-featured-title">대표 프로젝트</h2><p>문제 발견부터 분석·설계·실행까지, 직접 수행한 사례입니다.</p></div><a class="quiet-link" href="#projects">전체 프로젝트 보기</a></div>
+    <div id="home-featured-grid" class="home-featured-grid"></div>
+  </section>
 </section>
-<section><div class="eyebrow">HOW I WORK</div><h2>도메인이 달라도 적용하는 네 단계</h2><div class="flow"><div><span>01 · DISCOVER</span>현장 흐름과 불편 파악</div><div><span>02 · ANALYZE</span>데이터·예외 조건 분석</div><div><span>03 · DESIGN</span>규칙·정책·입력 구조 설계</div><div><span>04 · VALIDATE</span>파일럿·현장 적용·피드백</div></div>
-<div class="index"><a href="#case1">01 운영 자동화</a><a href="#case2">02 CX·VOC 모니터링</a><a href="#case3">03 사용자 입력 흐름</a><a href="#case4">04 데이터 기반 운영 판단</a><a href="#case5">05 운영 정책 설계</a><a href="#others">06 추가 개선 사례</a></div></section>
-<section id="projects"><div class="eyebrow">SELECTED CASE STUDIES</div><h2>대표 프로젝트</h2>
-<article class="case" id="case1">
-<div class="casehead"><div><div class="kicker">CASE 01 · PROCESS DESIGN / AUTOMATION</div><h3>입고·재고 검품 준비를 규칙화해<br/>반복적인 리스트 작성 업무를 줄이다</h3></div><span class="tag done">운영 적용</span></div>
-<div class="callout">현장 문제 직접 발굴·개선 제안 → 대상 선정·매칭·제외·분류 규칙 설계 → 두 검품 업무에 적용</div>
-<p>매일 여러 자료를 확인하고 엑셀에 옮겨 정리하는 업무를 직접 발견했습니다. 사람이 반복하던 판단을 규칙으로 정리하고, 집중입고와 재고검품의 서로 다른 데이터와 운영 조건에 맞춰 리스트 생성 과정을 개선했습니다.</p>
-<div class="grid2">
-<div class="mini"><div class="kicker">01 · 집중입고 리스트</div><h3>8~10분 → 3분 이내</h3><p>입고 이력·VOC·검품강화 목록·상품 정보를 연결해 상품 매칭·중복 제거·제외·분류·출력 과정을 자동화했습니다.</p><div class="small">집중입고 리스트 1회 작성 기준 · 기존 프로젝트 성과</div></div>
-<div class="mini"><div class="kicker">02 · 재고검품 리스트</div><h3>5분 이상 → 3분 이내</h3><p>엑셀에서 데이터를 개별 복사·정리하던 작업을, 스프레드시트에 WMS와 신선 VOC를 붙여넣은 후 검품 리스트를 생성하는 방식으로 전환했습니다.</p><div class="small">재고검품 리스트 1회 생성 기준 · 기존 최소 5분 이상 / 개선 후 최대 3분 이내</div></div>
-</div>
-<div class="block"><strong>문제 정의</strong><p>여러 데이터에서 검품 대상을 확인하고 복사·매칭·정렬하는 반복 작업이 필요했습니다. 대상 선정과 출력 준비를 담당자 수작업에 의존하는 흐름을 개선하고자 했습니다.</p></div>
-<div class="block"><strong>설계 판단 · 재고검품</strong><p>WMS와 신선 VOC를 입력 자료로 삼고, 중복 및 당일 제외 조건, 소분류·존별 분리, 출력 정렬 기준을 규칙으로 정리했습니다. 실제 검품 순서에 맞게 존명·지번 오름차순과 인쇄 형식을 구성했습니다.</p></div>
-<div class="block"><strong>직접 수행</strong><p>현장 문제 발굴과 개선 제안부터 업무 규칙 정의, Google Sheets·Apps Script 구현, 결과 확인과 운영 중 수정까지 수행했습니다. 데이터 두 종류를 붙여넣는 단계는 유지하고, 이후 리스트 생성·분류·출력 준비를 자동화했습니다.</p></div>
-<div class="flow"><div><span>INPUT</span>WMS·신선 VOC 입력</div><div><span>RULES</span>대상 선정·중복·제외</div><div><span>OUTPUT</span>존별 분리·정렬·출력</div><div><span>USE</span>재고검품 리스트 활용</div></div>
-<div class="compare"><div><b>AS-IS · 재고검품</b><strong>최소 5분 이상</strong><div class="small">엑셀에 개별 복사·정리하며 리스트 작성</div></div><div><b>TO-BE · 재고검품</b><strong>최대 3분 이내</strong><div class="small">WMS·VOC 입력 후 규칙에 따라 리스트 생성</div></div></div>
 
-<p class="small">Google Sheets · Google Apps Script · 업무 규칙 설계 · 데이터 매칭 · 출력 표준화</p>
-</article>
-<article class="case" id="case2"><div class="casehead"><div><div class="kicker">CASE 02 · CX ANALYTICS / DATA AUTOMATION</div><h3>고객 리뷰를 데이터화해<br/>확인해야 할 문제의 우선순위를 설계하다</h3></div><span class="tag">개인 프로젝트 · 구현</span></div>
-<div class="callout">리뷰 수집 → 규칙 기반 VOC 분류 → 이상징후 탐지 → 확인 우선순위 산정</div>
-<div class="grid2"><div><div class="block"><strong>문제 정의</strong><p>상품별 리뷰를 개별 확인하는 방식으로는 반복 불편과 변화 추이를 일관되게 파악하기 어렵다고 판단했습니다.</p></div><div class="block"><strong>설계 판단</strong><p>리뷰를 정형 데이터로 전환하고 발생 비율, 최근 변화, 이슈 중요도를 기준으로 확인 대상을 선별하도록 설계했습니다.</p></div></div><div><div class="block"><strong>직접 수행</strong><p>Apps Script로 상품 마스터 갱신, API 기반 리뷰 수집, 상품 매핑·중복 제거, 규칙 기반 감성·이슈 분류 및 모호한 문맥의 검토 표시를 구현했습니다.</p></div><div class="block"><strong>구현 결과</strong><p>리뷰 수집부터 감성·불편 유형 분류, 주간 추이 분석, 급증 상품 탐지 및 확인 우선순위 도출까지 연결한 개인용 VOC 모니터링 시스템을 구현했습니다.</p></div></div></div>
-<div class="flow"><div><span>COLLECT</span>상품·리뷰 수집</div><div><span>CLASSIFY</span>감성·불편 유형 분류</div><div><span>ANALYZE</span>VOC율·추이 분석</div><div><span>PRIORITIZE</span>확인 우선순위</div></div>
-<div class="grid2"><div class="mini"><b>VOC 지표 설계</b><div class="num">4주 이동평균</div><p>전체 수집 리뷰 대비 품질 관련 부정·혼합 리뷰 비율, 전주 대비 변화, 최근 7일과 직전 7일 비교</p></div><div class="mini"><b>급증 상품 판단 규칙</b><div class="num">+5%p</div><p>최근 7일 리뷰 5건 이상, 품질 VOC 3건 이상, 직전 7일 대비 VOC율 5%p 이상 상승을 모두 충족할 때 표시</p><div class="small">개인 분석용 초기 판단 기준</div></div></div>
-<div class="panel"><div class="kicker">OUTPUT · 분석 화면 구성</div><div class="grid3"><div><b>TODAY FOCUS</b><p class="small">최근 이슈와 가중치 기반 확인 우선순위</p></div><div><b>VOC WEEKLY</b><p class="small">주차별 건수·비율·이동평균</p></div><div><b>VOC DASHBOARD</b><p class="small">급증 SKU 및 주요 이슈 TOP 10</p></div></div><p class="small">고객 리뷰를 활용한 개인 분석 프로젝트입니다.</p></div><p class="small">Google Apps Script · Google Sheets · API · Rule-based Classification · CX Analytics</p></article>
-<article class="case" id="case3"><div class="casehead"><div><div class="kicker">CASE 03 · USER WORKFLOW / PILOT</div><h3>기록 누락 문제를 안내가 아닌<br/>입력 동선 재설계로 해결하려 하다</h3></div><span class="tag">2주 파일럿 완료</span></div>
-<div class="callout">반복 기록 업무 5개를 QR 진입점 하나로 통합 · 현장 피드백을 화면과 기능에 반영</div>
-<div class="grid2"><div><div class="block"><strong>문제 정의</strong><p>수기 대장 기록이 반복적으로 누락되는 현장 문제를 발견했고, 안내 강화만으로 해결하기 어렵다고 판단했습니다.</p></div><div class="block"><strong>설계 판단</strong><p>접속과 입력 과정을 단순화하는 QR·Web App 통합 방식을 직접 개선안으로 제안했습니다.</p></div></div><div><div class="block"><strong>직접 수행</strong><p>QR → Web App → Google Sheets 자동 누적 구조를 설계하고 2주간 파일럿을 운영하며 사용성 피드백을 반영했습니다.</p></div><div class="block"><strong>확인된 결과</strong><p>5개 업무의 진입점을 하나로 통합하고, 2주 파일럿에서 확인한 사용자 피드백을 개선에 반영했습니다.</p></div></div></div>
-<div class="flow"><div><span>ACCESS</span>QR 접속</div><div><span>SELECT</span>기록 업무 선택</div><div><span>INPUT</span>Web App 작성</div><div><span>STORE</span>Sheets 자동 누적</div></div>
-</article>
-<article class="case" id="case4"><div class="casehead"><div><div class="kicker">CASE 04 · DATA-DRIVEN DECISION</div><h3>고객 불만 비율과 품질 검증을<br/>운영 종료 판단에 연결하다</h3></div><span class="tag done">운영 반영</span></div>
-<div class="callout">거봉 시즌 종료 단축 제안 → 10월 21일 최종 입고 후 종료 반영</div>
-<div class="grid2"><div><div class="block"><strong>문제 정의</strong><p>시즌 말 거봉에서 선도·맛 관련 VOC와 낱알 탈락이 확인되어 판매 지속에 따른 리스크가 있었습니다.</p></div><div class="block"><strong>판단 근거</strong><p>VOC 발생률과 입고 검품, 판매기한 테스트를 함께 검토했습니다. 3일차 테스트에서 낱알 탈락이 추가 확인됐습니다.</p></div></div><div><div class="block"><strong>직접 수행</strong><p>거봉 450g·650g의 시즌 종료 시점 단축을 커머스에 제안했습니다.</p></div><div class="block"><strong>확인된 결과</strong><p>제안한 시즌 종료 시점이 실제 운영에 반영되어 10월 21일 최종 입고 후 종료됐습니다.</p></div></div></div>
-<div class="panel"><div class="kicker">거봉 450g VOC 발생률 비교</div><div class="metric"><span>41주 · 17건 / 2,090</span><span>0.81%</span></div><div class="bar"><i style="width:81%"></i></div><div class="metric"><span>42주 · 16건 / 1,633</span><span>0.98%</span></div><div class="bar"><i style="width:98%;background:#b18acb"></i></div><p class="small">건수는 17→16건으로 줄었지만 발생률은 0.17%p 상승. 막대는 1.00%를 비교 기준으로 표시.</p></div></article>
-<article class="case" id="case5"><div class="casehead"><div><div class="kicker">CASE 05 · POLICY DESIGN / QUALITY OPERATIONS</div><h3>평균값 뒤에 숨은 편차를 분석해<br/>관리 기준의 개선안을 설계하다</h3></div><span class="tag">파일럿 기준·제안</span></div>
-<div class="callout">수박 11 Brix 파일럿 기준 마련 · 사과 SKU별 최소당도 하한 관리방식 제안</div>
-<div class="grid2"><div class="mini"><b>수박 · 고객 경험과 기준 연결</b><p>단맛 관련 VOC, 측정 당도, 관능평가, 경쟁사 기준을 함께 비교해 11 Brix 검증용 파일럿 기준을 마련했습니다.</p><div class="num">11 Brix</div><div class="small">검증용 파일럿 기준</div></div><div class="mini"><b>사과 · 평균의 한계 보완</b><p>평균 당도가 기준을 충족해도 저당도 개체가 섞이는 문제를 SKU별 분포·표준편차·기준 미달률로 검토했습니다.</p><div class="small"><b>산출물:</b> SKU별 최소당도 하한 관리방식 제안</div></div></div>
-</article>
+<section id="profile-view" class="view" hidden aria-labelledby="profile-title">
+  <header class="profile-head">
+    <div><p class="overline">PROFILE · RESUME</p><h1 id="profile-title">김 제 은</h1><p class="profile-tagline">안녕하세요, 김제은 입니다.</p><p class="contacts"><a href="mailto:kimyn6727@naver.com">kimyn6727@naver.com</a><a href="tel:01036747328">010-3674-7328</a></p></div>
+    <img src="assets/profile.jpg" alt="김제은 프로필 사진" width="413" height="531">
+  </header>
+  <section class="intro-section"><h2>소개</h2><div><p class="profile-intro-lead"><strong>현장의 문제를 데이터와 자동화로 개선해 온 품질·운영 실무자입니다.</strong></p><p>식품 제조업 QA/QC와 컬리에서 신선식품 품질관리를 경험하며, 검품·회송·VOC 데이터를 바탕으로 개선 과제를 직접 발굴하고 업무 표준화와 자동화를 주도했습니다. 현장에 대한 이해를 바탕으로 문제 정의부터 개선안 설계·검증·적용까지 연결하는 실행력이 저의 강점입니다.</p></div></section>
+<section class="profile-section"><h2>주요 기술</h2><div class="tech-table-wrap"><table class="tech-table"><thead><tr><th scope="col">주요 기술</th><th scope="col">숙련도</th><th scope="col">설명</th></tr></thead><tbody><tr><th scope="row">Google Sheets</th><td class="tech-level">중</td><td>운영 데이터 정리·집계, 검품 리스트와 관리 시트 활용</td></tr><tr><th scope="row">Excel</th><td class="tech-level">중</td><td>데이터 정리·필터링, 마감·보고 자료 작성</td></tr><tr><th scope="row">Google Apps Script</th><td class="tech-level">하</td><td>AI로 생성한 스크립트를 업무에 적용하고 운영</td></tr><tr><th scope="row">ChatGPT · Gemini 활용</th><td class="tech-level">중</td><td>업무 요구사항을 구체화하고, 결과를 수정·검증해 실제 업무에 적용</td></tr></tbody></table></div></section>
+  <section class="profile-section"><div class="section-heading"><h2>경력</h2><button type="button" class="outline-button no-print" id="print-profile">이력서 인쇄 / PDF 저장</button></div><div id="profile-careers" class="career-list"></div></section>
+  
+  <section class="profile-section"><h2>학력</h2><div class="profile-row"><div><b>삼육대학교</b><p>동물생명자원학과 / 식품영양학과 복수전공 · 학사 졸업</p></div><time>2015.03 – 2019.08</time></div><div class="profile-row"><div><b>진명여자고등학교</b><p>졸업</p></div><time>2010.03 – 2013.02</time></div></section>
+  <section class="profile-section"><h2>자격사항</h2><div class="pill-group"><span class="pill neutral">식품기사</span><span class="pill neutral">위생사</span><span class="pill neutral">컴퓨터활용능력 1급</span></div></section>
 </section>
-<section id="others"><div class="eyebrow">ADDITIONAL IMPROVEMENTS</div><h2>다른 형태의 운영 문제도 같은 방식으로 접근했습니다.</h2><div class="grid2">
-<div class="mini"><span class="tag done">업무 개선</span><h3>QC 마감 공유 프로세스</h3><p>Reminder·Web App으로 공유 흐름을 재설계하여 업무 소요시간을 약 30분에서 15~20분으로 단축했습니다.</p></div>
-<div class="mini"><span class="tag done">표준화</span><h3>QC 온보딩 가이드 구축</h3><p>경험에 의존하던 검품·회송 절차를 사원용과 선임·스텝용 통합 가이드로 문서화했습니다.</p></div>
-<div class="mini"><span class="tag done">공정 개선</span><h3>간편과일 실링 불량 개선</h3><p>포장 공정에서 실링 터짐 원인을 확인하고 열선 높이를 조정했습니다.</p></div>
-<div class="mini"><span class="tag">개선 제안</span><h3>PB 간편과일 판매일수 검증</h3><p>변색·드립·맛 저하를 검토하고 일부 SKU의 판매마감일수 1일 단축 파일럿을 제안했습니다.</p></div>
-<div class="mini"><span class="tag">개선 제안</span><h3>캠벨·머루포도 운영 개선</h3><p>회송률과 판매기한 테스트에서 확인한 품질 리스크를 근거로 시즌 종료 개선안을 설계했습니다.</p></div>
-<div class="mini"><span class="tag">개선 제안</span><h3>바나나 포장 대안 설계</h3><p>기온 하강기 품질 이슈에 대응해 개별 에어캡 포장과 골판지 박스 포장 대안을 비교·제안했습니다.</p></div>
-</div></section>
-<section><div class="eyebrow">TRANSFERABLE CAPABILITIES</div><h2>상품은 달라져도, 문제를 해결하는 구조는 같습니다.</h2><p class="lead">현장 업무를 관찰하고 → 데이터로 문제를 구체화하고 → 사람이 반복하던 판단을 규칙으로 설계하고 → 실제 사용자와 운영 환경에서 검증합니다.</p>
-<p class="muted">제조와 이커머스에서 쌓은 경험을 바탕으로 운영기획, CX 운영, 프로세스 개선, 업무혁신 등 새로운 도메인의 운영 문제에도 이 접근법을 적용하고자 합니다.</p><a class="button" href="https://kimyn6727.github.io/portfolio/">이력서 보기 ↗</a></section>
-</main><footer class="footer"><div class="wrap">KIM JEEUN · Operations Planning / Process Improvement<br/>실제 적용, 파일럿, 개선 제안, 개인 프로젝트를 구분해 정리한 프로젝트 포트폴리오</div></footer></body></html>
-
+<section id="projects-view" class="view" hidden aria-labelledby="projects-title">
+  <header class="project-list-title"><p class="overline">PORTFOLIO</p><h1 id="projects-title">프로젝트 리스트</h1><p>회사별로 수행한 개선 과제와 성과를 정리했습니다.</p></header>
+  <div class="filter-toolbar"><div class="filter-group" aria-label="프로젝트 분야"><button type="button" data-filter="all" aria-pressed="true">전체</button><button type="button" data-filter="operations" aria-pressed="false">운영</button><button type="button" data-filter="planning" aria-pressed="false">기획</button><button type="button" data-filter="quality" aria-pressed="false">품질</button><button type="button" data-filter="data" aria-pressed="false">데이터</button></div><p id="list-count" aria-live="polite"></p></div>
+  <div id="projects-timeline" class="timeline"></div>
+</section>
+<section id="detail-view" class="view" hidden aria-label="프로젝트 상세">
+  <a id="detail-back-top" class="quiet-link" href="#projects">프로젝트 리스트</a><article id="detail-content"></article><div class="detail-actions"><a id="detail-back-bottom" class="outline-button" href="#projects">프로젝트 목록으로</a></div>
+</section>
+</main>
+<footer class="site-footer"><p>김제은 · 경력과 프로젝트</p><a href="mailto:kimyn6727@naver.com">kimyn6727@naver.com</a></footer>
+</body>
+</html>
